@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Formatting code is:",
+    "options": ["#", "+", "$", "~"],
+    "answer": "#"
+  },
+  {
+    "question": "Fill series command is used for......",
+    "options": ["To fill the series of data", "Fill the same data repeatedly", "Fill with text data", "All of the above"],
+    "answer": "To fill the series of data"
+  },
+  {
+    "question": "Which of the following is spreadsheet?",
+    "options": ["Access", "Word", "Table", "Excel"],
+    "answer": "Excel"
+  },
+  {
+    "question": "What is the value of mod((D3/10)+ int (D3/10),D3)), where D3=67",
+    "options": ["13", "12", "75", "12.7"],
+    "answer": "12.7"
+  },
+  {
+    "question": "The shortcut key to create default chart?",
+    "options": ["F1", "F10", "F2", "F11"],
+    "answer": "F11"
+  },
+  {
+    "question": "The format apply based on user criteria is called",
+    "options": ["Conditional formatting", "Auto formatting", "Style", "Theme"],
+    "answer": "Conditional formatting"
+  },
+  {
+    "question": "Which one of the following is highest priority operator?",
+    "options": ["()", "%", "/", "*"],
+    "answer": "()"
+  },
+  {
+    "question": "Pivot charts shows.......",
+    "options": ["Summarized data", "Grouping", "Latest data", "All of the above"],
+    "answer": "Summarized data"
+  },
+  {
+    "question": "The function upper(\"Nepal\" ) will give you",
+    "options": ["NEPAL", "Nepal", "Nepal", "Nepal"],
+    "answer": "NEPAL"
+  },
+  {
+    "question": "The scenario is used for......",
+    "options": ["What if analysis", "Data summarizing", "Data grouping", "All of the above"],
+    "answer": "Data summarizing"
+  },
+  {
+    "question": "What will happen if you drag downward for cell containing date?",
+    "options": ["Auto increment by day", "Auto increment by month", "Auto increment by year", "Copy same thing"],
+    "answer": "Auto increment by day"
+  },
+  {
+    "question": "Which is the absolute cell reference?",
+    "options": ["A1", "A$1", "$A1", "$A$1"],
+    "answer": "$A$1"
+  },
+  {
+    "question": "Summary function of Excel......",
+    "options": ["Stdv", "Num", "Sum", "All of the above"],
+    "answer": "Sum"
+  },
+  {
+    "question": "To activate cell",
+    "options": ["Tab", "Click", "Enter", "All"],
+    "answer": "All"
+  },
+  {
+    "question": "The divide symbol is......",
+    "options": [")", "D", "/", "\\"],
+    "answer": "/"
+  },
+  {
+    "question": "The multiplication symbol is.......",
+    "options": ["(", "M", "/", "*"],
+    "answer": "*"
+  },
+  {
+    "question": "In ms excel, when integrating word and excel, word is usually the...",
+    "options": ["Client", "Server", "Source", "All of the above"],
+    "answer": "Client"
+  },
+  {
+    "question": "In MS EXCEL 2003, Protection sub-menu is found in....",
+    "options": ["Tools", "View", "Insert", "Format"],
+    "answer": "Tools"
+  },
+  {
+    "question": "In MS-Excel, you can activate cell by:",
+    "options": ["Pressing an arrow key", "Pressing the tab key", "Clicking at cell", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "In MS-Excel, to delete an embedded object, first:",
+    "options": ["Select it and then press the delete key", "Double-click the object", "Select the object by clicking it", "Pressing the Shift +Delete keys"],
+    "answer": "Select it and then press the delete key"
+  },
+  {
+    "question": "In MS-Excel, to drag a selected range of data to another worksheet in the same workbook, use the:",
+    "options": ["Ctrl key", "Tab key", "Alt key", "Shift key"],
+    "answer": "Alt key"
+  },
+  {
+    "question": "Border and shading lies in which of the following menu?",
+    "options": ["Format", "Table", "Tools", "Windows"],
+    "answer": "Format"
+  },
+  {
+    "question": "Which is not a table property?",
+    "options": ["Cell", "Row", "Column", "Line"],
+    "answer": "Line"
+  },
+  {
+    "question": "Table sort....",
+    "options": ["Number", "Text", "Date", "All"],
+    "answer": "All"
+  },
+  {
+    "question": "Which is the highest evaluation operator precedence (order)?",
+    "options": ["()", "%", "=", "&"],
+    "answer": "()"
+  },
+  {
+    "question": "Which menu contains the sort commands?",
+    "options": ["Window", "Tools", "Data", "Edit"],
+    "answer": "Data"
+  },
+  {
+    "question": "In MS EXCEL 2003, Which is the valid range in excel?",
+    "options": ["A1:B2", "A1 to B2", "A1 to B2", "Edit"],
+    "answer": "A1:B2"
+  },
+  {
+    "question": "Filter is used for?",
+    "options": ["Extract the data", "Add the data", "Delete the data", "All of the above"],
+    "answer": "Extract the data"
+  },
+  {
+    "question": "Which is not the chart type?",
+    "options": ["Bar", "Pie", "Column", "Character map"],
+    "answer": "Character map"
+  },
+  {
+    "question": "Goals seek is......",
+    "options": ["A method of finding input value to meet target", "A method of finding output value", "Method of accumulating data", "All of the above"],
+    "answer": "A method of finding input value to meet target"
+  },
+  {
+    "question": "Auto fit is...................",
+    "options": ["Adjust the row height as contents", "Adjust the column width as contents", "Both a and b", "None"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "Which of the following is relational operator?",
+    "options": ["=", "+", "*", "/"],
+    "answer": "="
+  },
+  {
+    "question": "Which formula is used to make multiple calculations?",
+    "options": ["Simple", "Complex", "Natural", "None"],
+    "answer": "Complex"
+  },
+  {
+    "question": "To copy cell contents using drag and drop, press",
+    "options": ["End", "Shift", "Esc", "None"],
+    "answer": "None"
+  },
+  {
+    "question": "The auto fill features is",
+    "options": ["Extend sequential series", "Filling with same value", "Automatically adds a cell value", "None of the above"],
+    "answer": "Extend sequential series"
+  },
+  {
+    "question": "The Excel formula start with....",
+    "options": ["+", "_", ">", "="],
+    "answer": "="
+  },
+  {
+    "question": "Which menu allows you to insert function?",
+    "options": ["Edit", "Tools", "Format", "Insert"],
+    "answer": "Insert"
+  },
+  {
+    "question": "The content of a excel cell is...",
+    "options": ["32676", "255", "1024", "32000"],
+    "answer": "32000"
+  },
+  {
+    "question": "In MS EXCEL 2003, which is the default font in Excel?",
+    "options": ["Arial", "Courier", "Times New Roman", "Preeti"],
+    "answer": "Arial"
+  },
+  {
+    "question": "The auto sum button exists on......toolbar",
+    "options": ["Standard", "Chart", "Formatting", "Drawing"],
+    "answer": "Standard"
+  },
+  {
+    "question": "Which of the following is helps you to create or edit formula and also provide information about function?",
+    "options": ["Cell tip", "Formula palette", "Standard toolbar", "All of the above"],
+    "answer": "Formula palette"
+  },
+  {
+    "question": "The range of cells from which you want to count cells that meet the criteria is...",
+    "options": ["If count", "Count if", "Sum if", "None"],
+    "answer": "Count if"
+  },
+  {
+    "question": "In excel, multiplication is done by...",
+    "options": ["/", "*", "^", "&"],
+    "answer": "*"
+  },
+  {
+    "question": "Which one is the conditional operator?",
+    "options": ["OR", "IF", "AND", "Conditional"],
+    "answer": "IF"
+  },
+  {
+    "question": "To join text from two cells, which operator is used?",
+    "options": ["&", "^", "#", "%"],
+    "answer": "&"
+  },
+  {
+    "question": "To edit a chart object which is correct?",
+    "options": ["Click", "Drag", "Double click", "Triple click"],
+    "answer": "Double click"
+  },
+  {
+    "question": "To break page break horizontally, you can apply break....",
+    "options": ["Place the cursor in row", "Place the cursor in column", "Select the row below where you want to break", "All of the above"],
+    "answer": "Place the cursor in column"
+  },
+  {
+    "question": "A value used in a formula that does not change is called",
+    "options": ["Cell address", "Constant", "Function", "Range"],
+    "answer": "Constant"
+  },
+  {
+    "question": "When you are typing an equation into a cell the first thing that must be entered is......",
+    "options": ["The first cell reference", "Parenthesis", "Quotation marks", "An equal sign"],
+    "answer": "An equal sign"
+  },
+  {
+    "question": "The LEN function does what?",
+    "options": ["Compares the content's in two cells", "Counts the numbers of characters in a cell", "Deletes extra space in text", "An equal sign"],
+    "answer": "Counts the numbers of characters in a cell"
+  },
+  {
+    "question": "What is the result of 3^3+9/3+3?",
+    "options": ["30", "33", "35", "37"],
+    "answer": "33"
+  },
+  {
+    "question": "Excel has ........functions",
+    "options": ["Relative", "Text", "Built-in", "Imported"],
+    "answer": "Built-in"
+  },
+  {
+    "question": "In excel, to edit a cell content press.......key",
+    "options": ["F5", "F4", "F1", "F2"],
+    "answer": "F2"
+  },
+  {
+    "question": "A special marker that appears at the upper right corner of the active cell is called.....",
+    "options": ["Text", "Formula", "Cell", "Comment"],
+    "answer": "Comment"
+  },
+  {
+    "question": "A graphical form of worksheet of data is called....",
+    "options": ["Object", "Comment", "Formula", "Chart"],
+    "answer": "Chart"
+  },
+  {
+    "question": "Vertical alignment is used to adjust the text and numbers with the.......",
+    "options": ["Current row height", "Current column width", "Both a and b", "None of the above"],
+    "answer": "Current row height"
+  },
+  {
+    "question": "What is the sum of -3 and +3?",
+    "options": ["6", "0", "3", "-6"],
+    "answer": "0"
+  },
+  {
+    "question": "3-D reference in a formula......",
+    "options": ["Cannot be modified", "Only appeared on summary worksheets", "Limits the formatting options", "Spans worksheets"],
+    "answer": "Spans worksheets"
+  },
+  {
+    "question": "Excel is a...",
+    "options": ["Collection of worksheets", "Collection of rows and columns", "Collection of tables", "None of the above"],
+    "answer": "Collection of worksheets"
+  },
+  {
+    "question": "Using the F11 short cut key to create a chart on chart sheets creates......",
+    "options": ["A default charts", "A 2-dimensional chart", "A 2-dimensional bar chart", "A 3-dimensional line chart"],
+    "answer": "A 2-dimensional chart"
+  },
+  {
+    "question": "To drag a selected range of data to another worksheet in the same workbook, use the....",
+    "options": ["Ctrl key", "Alt key", "Shift key", "Tab key"],
+    "answer": "Alt key"
+  },
+  {
+    "question": "Which formula returns multiple calculations to a single formula?",
+    "options": ["Smart formula", "Standard formulas", "Array formula", "Complex formula"],
+    "answer": "Array formula"
+  },
+  {
+    "question": "The result of function left (\"Examination\", 4) is.......",
+    "options": ["No one", "Exam", "End", "Mina"],
+    "answer": "Exam"
+  },
+  {
+    "question": "3D reference in formula.......",
+    "options": ["Cannot be modified", "Spans worksheet", "Only apply on the summary worksheet", "Limit the formatting option"],
+    "answer": "Spans worksheet"
+  },
+  {
+    "question": "Types of filter are....",
+    "options": ["Auto filter", "Advanced filter", "Standard filter", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "Functions of goal seek is...",
+    "options": ["Method of finding input value", "Method of finding input value to meet target", "Method of accumulating data", "All of the above"],
+    "answer": "Method of finding input value to meet target"
+  },
+  {
+    "question": "Which is a cell contents?",
+    "options": ["Value", "Formula", "Format", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following is home cell?",
+    "options": ["A1", "R1C1", "Active cell", "Both a and b"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "The workbook is a collection of.....",
+    "options": ["Worksheets", "Workspaces", "Different types of sheets", "All of the above"],
+    "answer": "Different types of sheets"
+  },
+  {
+    "question": "The default sheet of excel is....",
+    "options": ["Data sheet", "Worksheet", "Chart sheet", "All of the above"],
+    "answer": "Worksheet"
+  },
+  {
+    "question": "Which of the following is not an operator?",
+    "options": [":", ";", "%", "OR"],
+    "answer": ";"
+  },
+  {
+    "question": "Which is not true for excel?",
+    "options": ["The formula bar appears at the bottom of toolbar", "Cell pointer can move around the spreadsheet", "You can add data from multiple sheets and workbook", "Worksheet can have only three sheets"],
+    "answer": "Worksheet can have only three sheets"
+  },
+  {
+    "question": "To arrange name list in alphabetically sequential order is....",
+    "options": ["Format", "Sorting", "Order", "List"],
+    "answer": "Sorting"
+  },
+  {
+    "question": "A numeric value can be presented as label, if it is processed with:",
+    "options": ["'", "!", "#", "&"],
+    "answer": "'"
+  },
+  {
+    "question": "In MS EXCEL 2003, which menu allows you to hide sheet?",
+    "options": ["View", "Insert", "Format", "Window"],
+    "answer": "Format"
+  },
+  {
+    "question": "What is the formula to a add A1 and B1?",
+    "options": ["=add (A1+B1)", "=(A2, B2)", "=A1+B1", "Sum (A1+B1)"],
+    "answer": "=A1+B1"
+  },
+  {
+    "question": "Which one of the following is odd?",
+    "options": ["Cells", "Rows", "Columns", "Pages"],
+    "answer": "Pages"
+  },
+  {
+    "question": "A group of cells in a spreadsheet could be described as a:",
+    "options": ["Range", "Formula", "Text", "Macro"],
+    "answer": "Range"
+  },
+  {
+    "question": "Comments put in cells are called............",
+    "options": ["Smart Tip", "Cell Tip", "Web Tip", "Soft Tip"],
+    "answer": "Cell Tip"
+  },
+  {
+    "question": "Ms-Excel is based on.......?",
+    "options": ["Windows", "Dos", "Unix", "Os/2"],
+    "answer": "Windows"
+  },
+  {
+    "question": "In Excel, you can sum a large range of data by simply selecting a tool button called.......?",
+    "options": ["Auto Fill", "Auto Correct", "Auto Sum", "Auto Format"],
+    "answer": "Auto Sum"
+  },
+  {
+    "question": "To select entire column in MS Excel, Press?",
+    "options": ["Ctrl +C", "Ctrl +Arrow", "Ctrl +S", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "Which function is not available in the consolidate dialog box?",
+    "options": ["Pmt", "Average", "Max", "Sum"],
+    "answer": "Pmt"
+  },
+  {
+    "question": "Which is not the function of \"Edit, Clear\" command?",
+    "options": ["Delete contents", "Delete notes", "Delete cells", "Delete formats"],
+    "answer": "Delete cells"
+  },
+  {
+    "question": "Microsoft Excel is powerful.........",
+    "options": ["Word processing package", "Spreadsheet package", "Communication S/W Package", "DBMS package"],
+    "answer": "Spreadsheet package"
+  },
+  {
+    "question": "How do you rearrange the data in ascending or descending order?",
+    "options": ["Data, sort", "Data, Form", "Data, Table", "Data, subtotals"],
+    "answer": "Data, sort"
+  },
+  {
+    "question": "Which chart can be creating in Excel?",
+    "options": ["Area", "Line", "Pic", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What will be output if you format the cell containing 5436.6 as '#,##0.00'?",
+    "options": ["5,430.00", "5,436.60", "5,436.8", "6.8"],
+    "answer": "5,436.60"
+  },
+  {
+    "question": "How do you wrap the text in a cell?",
+    "options": ["Format->Cell->Font", "Format->Cells->Protection", "Format->Cells->Number", "Format->cells->alignment"],
+    "answer": "Format->cells->alignment"
+  },
+  {
+    "question": "What does COUNT () function do?",
+    "options": ["Counts cells having alphabets", "Counts empty cells", "Counts cells having number", "Counts nun-empty cells"],
+    "answer": "Counts cells having number"
+  },
+  {
+    "question": "What is the shortcut key to highlight the entire column?",
+    "options": ["Ctrl +C", "Ctrl +Enter", "Ctrl +Page Up", "Ctrl +Space Bar"],
+    "answer": "Ctrl +Space Bar"
+  },
+  {
+    "question": "Excel displays the current cell address in the....",
+    "options": ["Formula bar", "Status bar", "Name box", "Title bar"],
+    "answer": "Name box"
+  },
+  {
+    "question": "What is the correct way to refer the cell A10 on sheet3 from sheet1?",
+    "options": ["Sheet3! A10", "Sheet1! A10", "Sheet3.A10", "A10"],
+    "answer": "Sheet1! A10"
+  },
+  {
+    "question": "Which language is used to create macros in Excel?",
+    "options": ["Visual Basic", "C", "Visual C++", "Java"],
+    "answer": "Visual Basic"
+  },
+  {
+    "question": "Which of the following is not a term of MS-Excel?",
+    "options": ["Cells", "Rows", "Columns", "Document"],
+    "answer": "Document"
+  },
+  {
+    "question": "How many worksheets can a workbook have?",
+    "options": ["3", "8", "255", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "In MS EXCEL 2003, Which would you choose to create a bar diagram?",
+    "options": ["Edit->Chart", "Insert->Chart", "Tools->Chart", "Format->Chart"],
+    "answer": "Insert->Chart"
+  },
+  {
+    "question": "Which setting you must modify to print a worksheet using letterhead?",
+    "options": ["Paper", "Margin", "Layout", "Orientation"],
+    "answer": "Margin"
+  },
+  {
+    "question": "What do you call the chart that shows the proportions of how one or more data elements relate to another data element?",
+    "options": ["XY Chart", "Line Chart", "Pie Chart", "Column Chart"],
+    "answer": "Pie Chart"
+  },
+  {
+    "question": "The spelling dialog box can be involved by choosing spelling from...................Menu.",
+    "options": ["Insert", "File", "Tools", "View"],
+    "answer": "Tools"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "question": "The Default row height in a MS excel worksheet is ........points.",
+    "options": ["10.75", "12.75", "13.75", "15.75"],
+    "answer": "12.75"
+  },
+  {
+    "question": "Which of the following formula is true in MS Excel?",
+    "options": ["B6 + C6", "=B6+C6", "A6+B6=", "A6+C6="],
+    "answer": "=B6+C6"
+  },
+  {
+    "question": "Operator used to combine text from two cells into one cell.",
+    "options": ["& (ampersand)", "= (Equal sign)", "(Space)", "All of the above"],
+    "answer": "& (ampersand)"
+  },
+  {
+    "question": "Which symbol is used before a number to make it into a label in MS-Excel?",
+    "options": ["\" (Quote)", "= (Equal)", "_ (Underscore)", "' (apostrophe)"],
+    "answer": "' (apostrophe)"
+  },
+  {
+    "question": "Which of the following is not valid data type in MS Excel?",
+    "options": ["Number", "Character", "Label", "Data/time"],
+    "answer": "Character"
+  },
+  {
+    "question": "In MS Excel, comments put it cells are called .......",
+    "options": ["Smart tip", "Cell tip", "Web tip", "Soft tip"],
+    "answer": "Cell tip"
+  },
+  {
+    "question": "Workbook is a collection of",
+    "options": ["Cells", "Worksheets", "Workspaces", "Projects"],
+    "answer": "Worksheets"
+  },
+  {
+    "question": "Shortcut key to bring format cell dialog box is:",
+    "options": ["Ctrl +F", "Ctrl +E", "Ctrl + 1", "Ctrl + D"],
+    "answer": "Ctrl + 1"
+  },
+  {
+    "question": "The cell reference $A$5 is a .......",
+    "options": ["Relative cell reference", "Absolute cell reference", "Mixed cell reference", "None of the above"],
+    "answer": "Absolute cell reference"
+  },
+  {
+    "question": "'OR' operator shows 'TRUE' value when...",
+    "options": ["All conditions are false", "Any one conditions is true", "Both conditions are true", "Both B & C"],
+    "answer": "Both B & C"
+  },
+  {
+    "question": "Xls is the file extension for ......... 2003.",
+    "options": ["MS Word", "MS Xls", "MS Excel", "None of the above"],
+    "answer": "MS Excel"
+  },
+  {
+    "question": "The formulas in MS Excel start with ......",
+    "options": ["/ (divide)", "+ (Plus)", "= (Equal)", "None of the above"],
+    "answer": "= (Equal)"
+  },
+  {
+    "question": "The advantage of using the spreadsheet is:",
+    "options": ["Calculations can be done automatically", "Changing data atomically updates calculations", "More flexibility", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "These are the three types of data found in spreadsheets:",
+    "options": ["Data, words, numbers", "Equations, data, numbers", "Words, Numbers, labels", "Numbers, formulas, labels"],
+    "answer": "Numbers, formulas, labels"
+  },
+  {
+    "question": "To merge a cell which tab do you use from the format cell menu?",
+    "options": ["Number tab", "Alignment tab", "Font tab", "Merge tab"],
+    "answer": "Merge tab"
+  },
+  {
+    "question": "How do you rearrange the data in ascending or descending order?",
+    "options": ["Data, sort", "Data, form", "Data, table", "Data, subtotal"],
+    "answer": "Data, sort"
+  },
+  {
+    "question": "Which of the following is an absolute cell reference?",
+    "options": ["! A!!", "$A$1", "#A#1", "A1"],
+    "answer": "$A$1"
+  },
+  {
+    "question": "Which symbols formula beings with?",
+    "options": ["=", "+", "(", "@"],
+    "answer": "="
+  },
+  {
+    "question": "To add two cells (A1 and A2) together you use the following formula:",
+    "options": ["=A1+A2", "=add (A1+A2)", "=together (A1:A2)", "A1 plus A2"],
+    "answer": "=A1+A2"
+  },
+  {
+    "question": "On the Excel sheet the active cell in indicated by:",
+    "options": ["A dark wide boarder", "A dotted boarder", "A blinking boarder", "No one of the above"],
+    "answer": "A dark wide boarder"
+  },
+  {
+    "question": "You can create hyperlinks from the Excel workbook to:",
+    "options": ["A webpage on company internet", "A webpage on the internet", "Other office 97 applications documents", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The cell labeled F5 refers to:",
+    "options": ["Function key F5", "Row F column 5", "Column F row 5", "Functions available in cell"],
+    "answer": "Column F row 5"
+  },
+  {
+    "question": "In MS EXCEL 2007 or latest version, Comments can be added to cells using ?",
+    "options": ["Insert Tab -> New Comment", "Review Tab -> New Comment", "Data Tab -> New Comment", "Formula Tab -> New Comment"],
+    "answer": "Review Tab -> New Comment"
+  },
+  {
+    "question": "How to display current date and time in MS Excel?",
+    "options": ["Time()", "Date()", "Today()", "Now()"],
+    "answer": "Now()"
+  },
+  {
+    "question": "In MS Excel B7:B9 indicates:",
+    "options": ["Cell B8 only", "Cell B7 and cell B9 only", "Cell B7 through B9", "None of the above"],
+    "answer": "Cell B7 through B9"
+  },
+  {
+    "question": "In MS Excel, what happens when dollar sign ($) are entered in a cell address (ex: $B$2:$B$10)",
+    "options": ["The status bar does not display the cell address", "An absolute cell address is created", "Cell address will change when it is copied to another cell", "The sheet tab is changed"],
+    "answer": "An absolute cell address is created"
+  },
+  {
+    "question": "In Ms Excel, what do you mean by a workspace?",
+    "options": ["Group of workbooks", "Group of columns", "Group of worksheets", "Group of rows"],
+    "answer": "Group of workbooks"
+  },
+  {
+    "question": "Which of the following is a popular DOS based spreadsheet package?",
+    "options": ["Lotus 1-2-3", "Word", "Smart cell", "Excel"],
+    "answer": "Lotus 1-2-3"
+  },
+  {
+    "question": "The intersection of row and column is called:",
+    "options": ["An equation", "Data", "A field", "A cell"],
+    "answer": "A cell"
+  },
+  {
+    "question": "Which of the following is the latest version of Excel?",
+    "options": ["Excel 2000", "Excel 2002", "Excel 2019", "Excel 2013"],
+    "answer": "Excel 2013"
+  },
+  {
+    "question": "How many characters can be typed in a single cell in Excel?",
+    "options": ["256", "1024", "32,000", "65,535"],
+    "answer": "32,000"
+  },
+  {
+    "question": "In MS EXCEL 2003, A Worksheet can have a maximum of ___ number of rows.",
+    "options": ["256", "1024", "32,000", "65,536"],
+    "answer": "65,536"
+  },
+  {
+    "question": "In MS EXCEL 2003, A typical worksheet has ___ number of columns.",
+    "options": ["128", "256", "512", "1024"],
+    "answer": "256"
+  },
+  {
+    "question": "In MS EXCEL 2003, Comments can be added to cells using",
+    "options": ["Edit -> Comments", "Insert -> Comment", "File -> Comments", "View -> Comments"],
+    "answer": "Insert -> Comment"
+  },
+  {
+    "question": "Which menu option can be used to split windows into two?",
+    "options": ["Format -> Window", "View -> Window -> Split", "Window -> Split", "View -> Split"],
+    "answer": "Window -> Split"
+  },
+  {
+    "question": "Getting data from a cell located in a different sheet is called ___",
+    "options": ["Accessing", "Referencing", "Updating", "Functioning"],
+    "answer": "Referencing"
+  },
+  {
+    "question": "Which elements of a worksheet can be protected from accidental modification?",
+    "options": ["Contents", "Objects", "Scenarios", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Data can be arranged in a worksheet in an easy to understand manner using",
+    "options": ["Auto Formatting", "Applying Styles", "Changing fonts", "All of these"],
+    "answer": "All of these"
+  },
+  {
+    "question": "Which area in an Excel window allows entering values and formulas",
+    "options": ["Title Bar", "Menu Bar", "Formula Bar", "Standard Tool Bar"],
+    "answer": "Formula Bar"
+  },
+  {
+    "question": "Multiple calculations can be made in a single formula using",
+    "options": ["Standard Formulas", "Array Formula", "Complex Formulas", "Smart Formula"],
+    "answer": "Array Formula"
+  },
+  {
+    "question": "In Excel, when the result is too long to feet in a cell what will displayed?",
+    "options": ["#N/A", "#Num", "Err", "####"],
+    "answer": "####"
+  },
+  {
+    "question": "To organize data in a list alphabetically, numerically or chronologically is known as:",
+    "options": ["Filter", "Sort", "Match", "Drag"],
+    "answer": "Sort"
+  },
+  {
+    "question": "What is the correct syntax of TRUNC function?",
+    "options": ["TRUNC(number,[ num_digits])", "TRUNC(number)", "TRUNC(number, num_digits, type)", "None of the above"],
+    "answer": "TRUNC(number,[ num_digits])"
+  },
+  {
+    "question": "Which is a spreadsheet package?",
+    "options": ["Lotus", "Excel", "Quattro Pro", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which is the shortcut key for row hide?",
+    "options": ["Ctrl+9", "Ctrl+F9", "Ctrl+Shift+F9", "Shift+F9"],
+    "answer": "Ctrl+9"
+  },
+  {
+    "question": "How many sheets are there in Excel workbook?",
+    "options": ["3", "Many", "2", "1"],
+    "answer": "Many"
+  },
+  {
+    "question": "What is the function of workspace?",
+    "options": ["Contain multiple workbooks", "Contain multiple worksheets", "Contain multiple cells", "All"],
+    "answer": "Contain multiple workbooks"
+  },
+  {
+    "question": "What is the name of Excel File?",
+    "options": ["Workbook", "Worksheet", "Spread sheet", "Spread book"],
+    "answer": "Workbook"
+  },
+  {
+    "question": "Category is written in",
+    "options": ["X-axis", "Y-axis", "Both", "None"],
+    "answer": "X-axis"
+  },
+  {
+    "question": "What is the function of filter?",
+    "options": ["Display the records that meet the criteria", "Display only one record to delete", "Modify all the records at once", "All of the above"],
+    "answer": "Display the records that meet the criteria"
+  },
+  {
+    "question": "Workspace is a...................",
+    "options": ["Collection of workbook", "Collection of sheet", "Collection of documents", "None of above"],
+    "answer": "Collection of workbook"
+  },
+  {
+    "question": "Which character fixes row or column",
+    "options": ["&", "$", "=", "@"],
+    "answer": "$"
+  },
+  {
+    "question": "What is the integer value of 3/2+5*0.5+A1, where A1=0.75?",
+    "options": ["4.75", "5", "3.75", "4"],
+    "answer": "4"
+  },
+  {
+    "question": "What characters begins the formula mode in Excel?",
+    "options": ["=", "+", "^", "*"],
+    "answer": "="
+  },
+  {
+    "question": "Which chart will show nominal data series?",
+    "options": ["Pie", "Bar", "Line", "Column"],
+    "answer": "Pie"
+  },
+  {
+    "question": "How many sheets will open when excel is loaded (default value)?",
+    "options": ["3", "5", "7", "Unlimited"],
+    "answer": "3"
+  },
+  {
+    "question": "In MS EXCEL 2003, Filter is available on............",
+    "options": ["Tools menu", "Data menu", "Edit menu", "View menu"],
+    "answer": "Data menu"
+  },
+  {
+    "question": "When insert a column in excel previous column moves on",
+    "options": ["Left side", "Left most side", "Right side", "Right most side"],
+    "answer": "Right side"
+  },
+  {
+    "question": "Function of filter is",
+    "options": ["Selection no.", "To extract specific item", "Select character", "All of the above"],
+    "answer": "To extract specific item"
+  },
+  {
+    "question": "Table is ..........",
+    "options": ["Row and column", "Field /column", "Row and chart", "None of the above"],
+    "answer": "Row and column"
+  },
+  {
+    "question": "The information of the cell gives on",
+    "options": ["Formula bar", "Name bar", "Name box", "Formatting bar"],
+    "answer": "Formula bar"
+  },
+  {
+    "question": "Command is associated with,",
+    "options": ["Disabled command", "Shortcut key", "None", "All"],
+    "answer": "Shortcut key"
+  },
+  {
+    "question": "To delete cell's content, press",
+    "options": ["Ctrl +D", "Alt + D", "Delete", "Esc"],
+    "answer": "Delete"
+  },
+  {
+    "question": "In MS EXCEL 2003, To view comment.............",
+    "options": ["Edit menu", "Inset menu", "View menu", "Format menu"],
+    "answer": "View menu"
+  },
+  {
+    "question": "The box which appear right side of chart is called",
+    "options": ["Legend", "Label", "Series", "Data marker"],
+    "answer": "Legend"
+  },
+  {
+    "question": "Which one is a last column?",
+    "options": ["II", "IV", "IX", "VI"],
+    "answer": "IV"
+  },
+  {
+    "question": "In MS EXCEL 2003, How many rows in Ms Excel?",
+    "options": ["65,535", "65,636", "66,535", "65,536"],
+    "answer": "65,536"
+  },
+  {
+    "question": "Find sum (A1:A7), if A1=2, A2=5, A3=1, A4=3, A5=4, A6=1, A7=blank",
+    "options": ["6", "14", "0", "16"],
+    "answer": "16"
+  },
+  {
+    "question": "Which one of the following shortcut key is used to insert the chart?",
+    "options": ["F10", "F11", "F2", "F8"],
+    "answer": "F11"
+  },
+  {
+    "question": "Which one is easiest way to insert a chart?",
+    "options": ["Select data -> chart Wizard", "Select data and press F11", "Insert -> Chart from menu", "None of the above"],
+    "answer": "Select data and press F11"
+  },
+  {
+    "question": "The best use of MS Excel is ............",
+    "options": ["Word processing", "Spreadsheet management", "Payroll and Balance sheet", "Data Processing"],
+    "answer": "Spreadsheet management"
+  },
+  {
+    "question": "In MS EXCEL 2003, which of the following is default sheet in MS-Excel?",
+    "options": ["Sheet1/Sheet2/Sheet3", "Sheet3/sheet2/sheet1", "Sheet1", "1/2/3"],
+    "answer": "Sheet1/Sheet2/Sheet3"
+  },
+  {
+    "question": "Which function is used to find the remainder?",
+    "options": ["Avg()", "Div()", "Fact ()", "Mod ()"],
+    "answer": "Mod ()"
+  },
+  {
+    "question": "Chart wizard completes any chart with...............steps.",
+    "options": ["2", "3", "4", "5"],
+    "answer": "4"
+  },
+  {
+    "question": "To rename sheet",
+    "options": ["Format / rename sheet", "View / rename sheet", "Insert/ rename sheet", "All of the above"],
+    "answer": "Format / rename sheet"
+  },
+  {
+    "question": "Which is not a consolidation?",
+    "options": ["Sum", "Average", "Count", "PMT"],
+    "answer": "PMT"
+  },
+  {
+    "question": "Default number of sheets in a workbook is.......",
+    "options": ["1", "3", "255", "many"],
+    "answer": "3"
+  },
+  {
+    "question": "Which is a valid cell address?",
+    "options": ["1A", "A1", "$1", "$A"],
+    "answer": "A1"
+  },
+  {
+    "question": "How do you keep boarder in excel?",
+    "options": ["Click to boarder button on standard toolbar", "Edit -> cells -> border page tab", "Format -> cells -> border page tab", "All of the above"],
+    "answer": "Format -> cells -> border page tab"
+  },
+  {
+    "question": "Hyperlink function in excel",
+    "options": ["Links between different cells", "Creates a shortcut to open a document stored on a disk", "Links with chart", "All of the above"],
+    "answer": "Creates a shortcut to open a document stored on a disk"
+  },
+  {
+    "question": "To display date and time",
+    "options": ["Now ()", "Today ()", "Date ()", "All of the above"],
+    "answer": "Now ()"
+  },
+  {
+    "question": "Filter",
+    "options": ["Extract the subset of data", "Extract the numeric data only", "Extract the character data only", "None of the above"],
+    "answer": "Extract the subset of data"
+  },
+  {
+    "question": "The function of Count A() is........",
+    "options": ["Counts the number of empty cells", "Counts the number of non empty cells", "Counts the number of cells contains number", "All of the above"],
+    "answer": "Counts the number of non empty cells"
+  },
+  {
+    "question": "What is the function of Alt+F9?",
+    "options": ["To insert field code", "Switching field code", "Run macro", "None of the above"],
+    "answer": "Switching field code"
+  },
+  {
+    "question": "In excel first two lines are fixed to every page for",
+    "options": ["Print", "Page setup", "Print preview", "None of the above"],
+    "answer": "Page setup"
+  },
+  {
+    "question": "Excel formula starts from....",
+    "options": ["Equal sign", "Function name", "Plus sign", "Opening parenthesis"],
+    "answer": "Equal sign"
+  },
+  {
+    "question": "Which is the correct example of function?",
+    "options": ["=add (A1:A2)", "=A1+A2", "=sum (A1:A2)", "A1+A2"],
+    "answer": "=sum (A1:A2)"
+  },
+  {
+    "question": "Ellipse (.....) Show......",
+    "options": ["Dialog box", "Entry box", "Window", "Menu"],
+    "answer": "Dialog box"
+  },
+  {
+    "question": "In MS Excel, if you type sort (abs (-81)), then it displays?",
+    "options": ["9", "-9", "0", "Wrong command"],
+    "answer": "9"
+  },
+  {
+    "question": "Which command makes the text \"Nepal\" capital?",
+    "options": ["Upper (\"Nepal\")", "Capital (Nepal)", "CAP \"Nepal\"", "Capital (\"Nepal\")"],
+    "answer": "Upper (\"Nepal\")"
+  },
+  {
+    "question": "To remove extra space from the left side of string which is used?",
+    "options": ["Left()", "Right()", "Ltrim()", "Rtrim()"],
+    "answer": "Ltrim()"
+  },
+  {
+    "question": "Which of the following formula is valid?",
+    "options": ["=sum(a4:zz5)", "=if(a5>23,\"pass\", \"fail\")", "=A1+A25", "=SUM(A1,A2)"],
+    "answer": "=A1+A25"
+  },
+  {
+    "question": "Which is not a valid cell reference in excel?",
+    "options": ["Relative reference", "Mixed reference", "Absolute reference", "Join reference"],
+    "answer": "Join reference"
+  },
+  {
+    "question": "If a1=5, b2=6, c2=10.5, then what will be the output of =int (sum(a1,b2,c2))",
+    "options": ["21", "22", "21.5", "None"],
+    "answer": "21"
+  },
+  {
+    "question": "Workbook is a collection of.........",
+    "options": ["worksheet", "workbook", "workspace", "All of the above"],
+    "answer": "worksheet"
+  },
+  {
+    "question": "Shortcut key to move into the next sheet?",
+    "options": ["Page up", "Ctrl +Page Up", "Ctrl +page down", "Page down"],
+    "answer": "Ctrl +page down"
+  },
+  {
+    "question": "When you cut the text what will happen in excel?",
+    "options": ["Remove the text after the paste", "Removes the text before paste", "Does not do anything", "Creates multiple copies without"],
+    "answer": "Remove the text after the paste"
+  },
+  {
+    "question": "Graphic object is used in chart for?",
+    "options": ["Emphasis the data", "Highlight data", "Entertainment", "All of the above"],
+    "answer": "Emphasis the data"
+  },
+  {
+    "question": "Excel formula stars with........",
+    "options": ["=", "+", "/", "&"],
+    "answer": "="
+  },
+  {
+    "question": "=Sum (A1:A3) is equivalent with......",
+    "options": ["=A1+A3", "A1+A2+A3", "=A1+A2+A3", "= Add (A1:A3)"],
+    "answer": "=A1+A2+A3"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Which key do you press to check spelling?",
+    "options": ["F3", "F5", "F7", "F9"],
+    "answer": "F7"
+  },
+  {
+    "question": "To record a sequence of keystrokes and mouse actions to play back later we use:",
+    "options": ["Media player", "Sound Recorder", "Calculator", "Macro Recorder"],
+    "answer": "Macro Recorder"
+  },
+  {
+    "question": "We can save and protect the workbook by",
+    "options": ["Write Reservation Password", "Protection Password", "Read only recommended", "Any of the above"],
+    "answer": "Any of the above"
+  },
+  {
+    "question": "The first cell in Excel worksheet is labeled as",
+    "options": ["AA", "A1", "Aa", "A0"],
+    "answer": "A1"
+  },
+  {
+    "question": "What are the tabs that appear at the bottom of each workbook called?",
+    "options": ["Reference tabs", "Position tabs", "Location tabs", "Sheet tabs"],
+    "answer": "Sheet tabs"
+  },
+  {
+    "question": "What is represented by the small, black square the lower-right corner of an active cell or range?",
+    "options": ["Copy handles", "Fill handle", "Insert handle", "Border"],
+    "answer": "Fill handle"
+  },
+  {
+    "question": "In Excel, a Data series is defined as what?",
+    "options": ["A type of chart", "A cell references.", "A collection of related data", "A division of results"],
+    "answer": "A collection of related data"
+  },
+  {
+    "question": "In Excel, the fill color button on the Formatting toolbar is used for what?",
+    "options": ["To insert a background", "To add boarders.", "To select a distribution of figures", "To add shading or color to a cell range."],
+    "answer": "To add shading or color to a cell range."
+  },
+  {
+    "question": "In help menu of Excel, which of the following tabs are found?",
+    "options": ["Contents tab", "Answer Wizard tab", "Index tab", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "A ...................is a grid with labeled columns and rows.",
+    "options": ["Dialog box", "Worksheet", "Clipboard", "Toolbar"],
+    "answer": "Worksheet"
+  },
+  {
+    "question": "The active cell:",
+    "options": ["Is defined by a bold boarder around the cell.", "Receives the data the user enters.", "It is the formula bar.", "Only a and b"],
+    "answer": "Only a and b"
+  },
+  {
+    "question": "Which function is used to calculate depreciation, rates of return, future values and loan payment amounts?",
+    "options": ["Logical", "Math & Trigonometry", "Statistical", "Financial"],
+    "answer": "Financial"
+  },
+  {
+    "question": "B7:B9 indicates:",
+    "options": ["Cells B7 and cell B9 only", "Cells B7 through B9", "Cell B8 only.", "None of the above"],
+    "answer": "Cells B7 through B9"
+  },
+  {
+    "question": "The cancel and Enter buttons appear in the:",
+    "options": ["Title bar", "Formula bar", "Menu bar", "Sheet tabs"],
+    "answer": "Formula bar"
+  },
+  {
+    "question": "Ms Excel can be used to automate",
+    "options": ["Financial statements, Business forecasting", "Transaction registers, inventory control", "Accounts receivable, accounts payable", "Any of the above"],
+    "answer": "Any of the above"
+  },
+  {
+    "question": "NOT, AND, OR and XOR are",
+    "options": ["Logical operators", "Arithmetic operators", "Relational operators", "None of the above"],
+    "answer": "Logical operators"
+  },
+  {
+    "question": "In a report, you need to show the monthly rainfall in Nepal. The best way to do this is to insert a",
+    "options": ["Calendar", "Photograph of rainfall", "Chart showing rainfall amounts", "Database of rainfall"],
+    "answer": "Chart showing rainfall amounts"
+  },
+  {
+    "question": "You want to record experiment information and create a chart that shows the rate of crystal growth over a period of time. The best application to use would be:",
+    "options": ["Word Processing", "Spreadsheet", "Database", "Graphics"],
+    "answer": "Spreadsheet"
+  },
+  {
+    "question": "You are editing a worksheet that you had previously saved. If you want to save the edited sheet without losing the original one, which command should you use?",
+    "options": ["New", "Save As", "Edit", "Save"],
+    "answer": "Save As"
+  },
+  {
+    "question": "If you want to have a blank line after the title in a worksheet, what is the best thing for you to do?",
+    "options": ["Re-format the spreadsheet", "Insert a row", "Increase the column width", "Use the spacebar"],
+    "answer": "Insert a row"
+  },
+  {
+    "question": "In order to arrange the countries from those with the highest population to those with the lowest, you need to sort on the population field in...................",
+    "options": ["Ascending order", "Descending order", "Alphabetical order", "Random order"],
+    "answer": "Descending order"
+  },
+  {
+    "question": "In order to perform a calculation in a spreadsheet, you need to use a:",
+    "options": ["Table", "Formula", "Tiled", "Variable"],
+    "answer": "Formula"
+  },
+  {
+    "question": "The box on the chart that contains the name of each individual record is called the ...................",
+    "options": ["Cell", "Title", "Axis", "Legend"],
+    "answer": "Legend"
+  },
+  {
+    "question": "If you want all of the white cats grouped together in the database, you need to sort by...................",
+    "options": ["Color, then gender", "Pet type, the Color", "Pet type, then gender", "Color, then Pet Name"],
+    "answer": "Pet type, the Color"
+  },
+  {
+    "question": "You accidentally erased a record in the sheet. What command can used to restore it immediately?",
+    "options": ["Insert", "Copy", "Undo", "Replace"],
+    "answer": "Undo"
+  },
+  {
+    "question": "Where a row and a column meet, what do you call that?",
+    "options": ["A cell", "A block", "A box", "None of the above"],
+    "answer": "A cell"
+  },
+  {
+    "question": "How do you tell one cell from another?",
+    "options": ["By numbers", "By letters", "By it address", "By color"],
+    "answer": "By it address"
+  },
+  {
+    "question": "Which is an example of a function?",
+    "options": ["=add (A1:A2)", "=A1+A2", "=sum (A1:A2)", "A1+A2"],
+    "answer": "=sum (A1:A2)"
+  },
+  {
+    "question": "What is symbol for multiplying?",
+    "options": [">", "/", "!", "*"],
+    "answer": "*"
+  },
+  {
+    "question": "What is the symbol for dividing?",
+    "options": ["/", "%", "&", "#"],
+    "answer": "/"
+  },
+  {
+    "question": "You can convert existing Excel Worksheet data and chart to HTML document by using the",
+    "options": ["FTP Wizard", "Internet Assistant wizard.", "Internet Wizard", "Import wizard."],
+    "answer": "Internet Assistant wizard."
+  },
+  {
+    "question": "When you want to insert a blank embedded Excel object in a word document you can.",
+    "options": ["Click the object command on the insert menu.", "Click the office links buttons on the standard toolbar", "Click the create worksheet button on the formatting toolbar.", "Click the create worksheet button on the formatting toolbar"],
+    "answer": "Click the object command on the insert menu."
+  },
+  {
+    "question": "A data map is helpful",
+    "options": ["When you have too much data to chart", "To show a geographic distribution of data.", "To compare data points.", "To show change in data over time."],
+    "answer": "To show a geographic distribution of data."
+  },
+  {
+    "question": "Give me an example of a cell address",
+    "options": ["11 25", "911", "41A", "A21"],
+    "answer": "A21"
+  },
+  {
+    "question": "What are the major application area of Electronic spread sheet's?",
+    "options": ["Financial Modeling", "Basic Spreadsheet calculation.", "Scientific data processing", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Hyperlink can be",
+    "options": ["Text", "Drawing object", "Pictures", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "You cannot link excel worksheet data to a word document.",
+    "options": ["With the right drag method.", "With a hyperlink", "With the copy and paste special commands", "With the copy and paste button on the standard toolbar."],
+    "answer": "With the copy and paste button on the standard toolbar."
+  },
+  {
+    "question": "Tab scrolling buttons.",
+    "options": ["Allow you to view different worksheet.", "Allow you to view additional worksheet rows down.", "Allow you to view additional worksheet columns to the right.", "Allow you to view additional sheet tabs."],
+    "answer": "Allow you to view additional sheet tabs."
+  },
+  {
+    "question": "Statement of valid",
+    "options": ["=5+41", "5+41", "Both of a and b", "None of them"],
+    "answer": "=5+41"
+  },
+  {
+    "question": "You can use the formula palette to",
+    "options": ["Format cells containing numbers", "Create and edit formulas containing functions", "Enter assumptions data", "Copy a range of cells."],
+    "answer": "Create and edit formulas containing functions"
+  },
+  {
+    "question": "Which of the following is a correct order of precedence in formula calculation?",
+    "options": ["Multiplication and division exponentiation positive", "Multiplication and division, positive and negative values, addition and subtraction.", "Addition and subtraction, positive and negative values, exponentiation.", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "To hold down column titles in place so that they do not scroll when you scroll a worksheet click the.",
+    "options": ["Unfreeze panes command on the window menu", "Freeze panes command on the window menu", "Hold titles command on the edit menu", "Split command on the window menu"],
+    "answer": "Freeze panes command on the window menu"
+  },
+  {
+    "question": "To inset three columns between columns d and e you would",
+    "options": ["Select column d", "Select column e", "Select columns e, f and g", "Select columns c, d and e"],
+    "answer": "Select columns e, f and g"
+  },
+  {
+    "question": "When working in page break preview, you can",
+    "options": ["View exactly where each page break occurs", "Change the print area", "Add or remove page breaks", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "When you work with large worksheets, you may need to",
+    "options": ["Size the worksheet to fit on a specific number of pages.", "Add and remove page breaks", "Specify only certain print areas.", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The value appear at the data marker of chart is",
+    "options": ["Data point", "Legend", "Data Label", "Data Table"],
+    "answer": "Legend"
+  },
+  {
+    "question": "When you print preview a worksheet",
+    "options": ["The entire worksheet is displayed.", "The select range is displayed", "The active portion of the worksheet is displayed", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "You can print",
+    "options": ["A rang of cells by rang name", "An entire workbook", "A single worksheet", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The chart wizard",
+    "options": ["Can place a chart on a new chart sheet or on any sheet in the workbook.", "Can only place a chart on a new black worksheet.", "Can only be used to create embedded chart.", "Can only place a chart on a new chart sheet."],
+    "answer": "Can place a chart on a new chart sheet or on any sheet in the workbook."
+  },
+  {
+    "question": "Gridlines",
+    "options": ["May be turned off for display but turned on for printing", "May be turned on or off for display and printing.", "None of the above", "Both a and c"],
+    "answer": "May be turned on or off for display and printing."
+  },
+  {
+    "question": "When creating a vertical page break",
+    "options": ["The active cell must be a 1", "The active cell can be anywhere in the worksheet.", "The active cell must be in row", "The active cell must be in column a"],
+    "answer": "The active cell must be in row"
+  },
+  {
+    "question": "Microsoft Excel is usable software to choose for",
+    "options": ["Creating brochure", "Calculating annual sales for a product line", "Giving a slide show", "Processing purchase order on a web site"],
+    "answer": "Calculating annual sales for a product line"
+  },
+  {
+    "question": "On excel worksheet, individual cells can contain:",
+    "options": ["Text and graphics", "Numbers", "Formulas", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "From the print dialog box, you can:",
+    "options": ["Set page margins", "Add a header and footer", "Add pages breaks", "Determine the number of copies to be printed"],
+    "answer": "Determine the number of copies to be printed"
+  },
+  {
+    "question": "By default, text is left-aligned when entered into a cell, and number are right aligned",
+    "options": ["True", "False", "Both a & b", "None of the above"],
+    "answer": "True"
+  },
+  {
+    "question": "After clicking the AutoSum button on the standard toolbar, you can read the arguments of the new sum formula in the:",
+    "options": ["Formula bar", "Status bar", "The active cell containing the formula", "Both a and c"],
+    "answer": "Both a and c"
+  },
+  {
+    "question": "Which of the following are properties of a graphic that can be formatted form the picture format dialog box?",
+    "options": ["Size, colors and lines", "Text wrapping and horizontal alignment", "Alternative", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "On which of the following menus can you find the web page preview command?",
+    "options": ["The file menu", "The edit menu", "The tools menu", "The view menu"],
+    "answer": "The file menu"
+  },
+  {
+    "question": "You can only merge workbooks that originate from the same file.",
+    "options": ["True", "False", "Both of the above", "None of the above"],
+    "answer": "True"
+  },
+  {
+    "question": "Under which of the following menus is the conditional formatting command available?",
+    "options": ["Tools", "Insert", "Windows", "Format"],
+    "answer": "Format"
+  },
+  {
+    "question": "The sort a list using multiple criteria:",
+    "options": ["Click the data menu and click sort", "Click the sort ascending button on the standard toolbar", "Click the tools menu and click sort", "None of the above"],
+    "answer": "Click the data menu and click sort"
+  },
+  {
+    "question": "Rules can only apply to items arriving in your inbox",
+    "options": ["True", "False", "Both a and b", "None of the above"],
+    "answer": "False"
+  },
+  {
+    "question": "Which of the following formulas could you enter in a worksheet cell to produce a resulting value of 18?",
+    "options": ["=(4+2)*3", "=4+2*3", "4+2*3=", "Both a and b"],
+    "answer": "=(4+2)*3"
+  },
+  {
+    "question": "When you want to enter a reference to a cell on another worksheet, you need to type the name of the worksheet followed by which of the following character?",
+    "options": ["@", "(", "!", "#"],
+    "answer": "!"
+  },
+  {
+    "question": "The placeholder cell through which Excel feeds the Input variable is called:",
+    "options": ["The variable cell", "The input cells", "The data table cell", "The empty cell"],
+    "answer": "The input cells"
+  },
+  {
+    "question": "To open the data table dialog box:",
+    "options": ["Click the insert menu and click data table", "Click the data menu and Click Table", "Click the Inset menu and click Scenarios", "None of the above"],
+    "answer": "Click the data menu and Click Table"
+  },
+  {
+    "question": "To move the mouse pointer particular rows and column",
+    "options": ["Go to from edit menu", "Jump from edit menu", "Pressing F5", "Both a & c"],
+    "answer": "Both a & c"
+  },
+  {
+    "question": "To activate the previous cell in a pre-selected range, press key",
+    "options": ["Alt", "Tab", "Enter", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "A data table can solve problem with",
+    "options": ["Two variables", "Three variables", "Four variables", "Both a and b"],
+    "answer": "Two variables"
+  },
+  {
+    "question": "In a worksheet you can select",
+    "options": ["The entire worksheet", "Rows", "Columns", "All"],
+    "answer": "All"
+  },
+  {
+    "question": "You can activate a cell by",
+    "options": ["Pressing the Tab key", "Clicking the cell", "Pressing an arrow key", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following methods can't be used to entry data in a cell?",
+    "options": ["Pressing an arrow key", "Pressing the Tab key", "Pressing Esc key", "Clicking on the formula bar."],
+    "answer": "Pressing Esc key"
+  },
+  {
+    "question": "Which is not toolbar?",
+    "options": ["Standard toolbar", "Formatting toolbars", "Menu bar", "Drawing toolbar"],
+    "answer": "Menu bar"
+  },
+  {
+    "question": "Each excel file is called a workbook because",
+    "options": ["It can contain text and data", "It can be modified", "It can contain many sheets including worksheets and chart sheets", "You have to work hard to create it."],
+    "answer": "It can contain many sheets including worksheets and chart sheets"
+  },
+  {
+    "question": "Concatenation of text can be done using",
+    "options": ["Apostrophe(')", "Exclamation (!)", "Hash(#)", "Ampersand (&)"],
+    "answer": "Ampersand (&)"
+  },
+  {
+    "question": "Which is not menu?",
+    "options": ["Windows", "File", "Table", "Edit"],
+    "answer": "Table"
+  },
+  {
+    "question": "Which of the following is not an example of value?",
+    "options": ["550", "July 10, 2001", "65%", "Derail number 605544"],
+    "answer": "Derail number 605544"
+  },
+  {
+    "question": "You can copy data or formulas.",
+    "options": ["With the copy, paste and cut commands on the edit menu", "With commands on a shortcut menu", "With buttons on the standard toolbars.", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "You can insert labels for",
+    "options": ["All the data makers on a chart", "A data series", "A selected data marker", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "When you use the fill effects in the format data series dialog box, you can not",
+    "options": ["Rotate text on the chart.", "Add interest to a chart", "Help explain the chart data.", "All of the above"],
+    "answer": "Rotate text on the chart."
+  },
+  {
+    "question": "In which short cut key used to switch between sheets to sheet.",
+    "options": ["Ctrl +S", "Ctrl +Page Up", "Ctrl +Page down", "Both b & c"],
+    "answer": "Both b & c"
+  },
+  {
+    "question": "You can use the formula palette to",
+    "options": ["format cells containing numbers", "create and edit formula containing functions", "enter assumptions data", "Copy a range of cells"],
+    "answer": "create and edit formula containing functions"
+  },
+  {
+    "question": "Which tool you will use to join some cells and place the content at the middle of joined cell?",
+    "options": ["From Format Cells dialog box click on Merge Cells check box", "From Format Cells dialog box select the Centered alignment", "From Format Cells dialog box choose Merge and Center check box", "Click on Merge and Center tool on formatting toolbar"],
+    "answer": "Click on Merge and Center tool on formatting toolbar"
+  },
+  {
+    "question": "To common wild characters that excel recognizer are",
+    "options": ["* and ?", "< and >", "^ and /", "+ and -"],
+    "answer": "* and ?"
+  },
+  {
+    "question": "Tab scroll buttons are place on Excel screen",
+    "options": ["towards the bottom right corner", "towards the bottom left corner", "towards the top right corner", "Towards the top left corner"],
+    "answer": "towards the bottom left corner"
+  },
+  {
+    "question": "The Name box on to the left of formula bar",
+    "options": ["shows the name of workbook currently working on", "shows the name of worksheet currently working on", "shows the name of cell or range currently working on", "None of above"],
+    "answer": "shows the name of cell or range currently working on"
+  },
+  {
+    "question": "Each excel file is a workbook that contains different sheets. Which of the following cannot be a sheet in workbook?",
+    "options": ["work sheet", "Chart sheet", "module sheet", "Data sheet"],
+    "answer": "Data sheet"
+  },
+  {
+    "question": "Which of the following is not the correct method of editing the cell content?",
+    "options": ["Press the Alt key", "Press the F2 key", "Click the formula bar", "Double click the cell"],
+    "answer": "Press the Alt key"
+  },
+  {
+    "question": "You can merge the main document with data source in Excel. In mail merge operation, Word is usually",
+    "options": ["server", "source", "client", "None"],
+    "answer": "client"
+  },
+  {
+    "question": "You want to set such that when you type Baishakh and drag the fill handle, Excel should produce Jestha, Aashadh and so on. What will you set to affect that?",
+    "options": ["Custom List", "Auto Fill Options", "Fill Across Worksheet", "Fill Series"],
+    "answer": "Custom List"
+  },
+  {
+    "question": "Where can you change automatic or manual calculation mode in Excel?",
+    "options": ["Double CAL indicator on status bar", "Go to Tools -> Options -> Calculation and mark the corresponding radio button", "Both of above", "None of above"],
+    "answer": "Both of above"
+  },
+  {
+    "question": "How can you show or hide the gridlines in Excel Worksheet?",
+    "options": ["Go to Tools --> Options --> View tab and mark or remove the check box named Gridline", "Click Gridline tool on Forms toolbar", "Both of above", "None of above"],
+    "answer": "Both of above"
+  },
+  {
+    "question": "How can you update the values of formula cells if Auto Calculate mode of Excel is disabled?",
+    "options": ["F8", "F9", "F10", "F11"],
+    "answer": "F9"
+  },
+  {
+    "question": "Which of the following Excel screen components can NOT be turned on or off?",
+    "options": ["Formula Bar", "Status Bar", "Tool Bar", "None of above"],
+    "answer": "None of above"
+  },
+  {
+    "question": "What happens when you press Ctrl + X after selecting some cells in Excel?",
+    "options": ["The cell content of selected cells disappears from cell and stored in clipboard", "The cells selected are marked for cutting", "The selected cells are deleted and the cells are shifted left", "The selected cells are deleted and cells are shifted up"],
+    "answer": "The cells selected are marked for cutting"
+  },
+  {
+    "question": "Which of the following option is not available in Paste Special dialog box?",
+    "options": ["Add", "Subtract", "Divide", "SQRT"],
+    "answer": "SQRT"
+  },
+  {
+    "question": "Which command will you choose to convert a column of data into row?",
+    "options": ["Cut and Paste", "Edit -> Paste Special -> Transpose", "Both of above", "None of above"],
+    "answer": "Edit -> Paste Special -> Transpose"
+  },
+  {
+    "question": "It is acceptable to let long text flow into adjacent cells on a worksheet when",
+    "options": ["data will be entered in the adjacent cells", "no data will be entered in the adjacent cells", "there is no suitable abbreviation for the text", "there is not time to format the text"],
+    "answer": "no data will be entered in the adjacent cells"
+  },
+  {
+    "question": "Which of the cell pointer indicates you that you can make selection?",
+    "options": ["Doctor's symbol (Big Plus)", "small thin plus icon", "Mouse Pointer with anchor at the tip", "None of above"],
+    "answer": "Doctor's symbol (Big Plus)"
+  },
+  {
+    "question": "Which of the cell pointer indicates that you can fill series?",
+    "options": ["Doctor's symbol (Big Plus)", "small thin plus icon", "Mouse Pointer with anchor at the tip", "None of above"],
+    "answer": "small thin plus icon"
+  }
+]
